@@ -1,51 +1,72 @@
-## Hi there! 👋
+# 👋 Hi, I'm Engjell Hasani
 
-I'm **Engjëll**, a passionate developer based in **Prishtine, Kosovo**. I love creating innovative web applications and exploring new technologies. My motto: "Code is like humor. When you have to explain it, it’s bad."
+🚀 Full-stack developer | AI builder | Startup-minded  
+🧠 Turning ideas into products (and keeping most of the good stuff private 😄)
 
-## About Me
+---
 
-I am a software developer with a strong focus on building web applications using modern technologies. Currently, I work on various projects, many of which are private. You can find some of my public repositories below. I enjoy turning ideas into reality and love the challenge of problem-solving in coding.
+## 🧑‍💻 About Me
 
-## Skills & Technologies
+- 🔭 Working on **AI-powered products**, medical imaging, and SaaS platforms  
+- 🌍 Focused on **international clients & scalable systems**
+- 🧪 Playing with **AI, automation, and data-heavy applications**
+- 🤫 Most of my serious work lives in **private repositories**  
+  > Because production code ≠ open-source therapy 😉
 
-react,nextjs,graphql,tailwind,docker,html,css,mysql,mongodb,git,github,redux,prisma,express,vercel,heroku
+---
 
-## Top Projects
+## 🛠️ Tech Stack
 
-- [Stay Guide](https://github.com/engjellhas/stay-guide)
-  - A user-friendly guide application built with TypeScript.
-  - 🌟 0 stars | 🐴 0 forks | 💬 0 open issues
-- [Kids Books](https://github.com/engjellhas/kids-books)
-  - A collection of educational books for kids.
-  - 🌟 0 stars | 🐴 0 forks | 💬 0 open issues
-- [Maica Etnike](https://github.com/engjellhas/maica-etnike)
-  - E-commerce web shop for traditional products.
-  - 🌟 0 stars | 🐴 0 forks | 💬 0 open issues
-- [CRUD News App](https://github.com/engjellhas/CRUD-NEWS-APP)
-  - A full-stack MERN application for managing news articles.
-  - 🌟 0 stars | 🐴 0 forks | 💬 0 open issues
-- [Weather React App](https://github.com/engjellhas/Wather-React-App)
-  - A responsive weather application built with React.js.
-  - 🌟 0 stars | 🐴 0 forks | 💬 0 open issues
+**Frontend**
+- React, Next.js, Vite
+- Tailwind CSS, Shadcn UI
 
-## GitHub Stats
+**Backend**
+- Node.js, NestJS
+- REST APIs, Auth, Background Jobs
 
-👩‍💻 **Public Repositories:** 14  
-👥 **Followers:** 4  
-👤 **Following:** 8  
+**AI / Data**
+- Transformers, HuggingFace
+- Medical imaging (DICOM, X-ray, CT)
+- Python, ML pipelines
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=engjellhas&show_icons=true&theme=radical)
+**Infra & Tools**
+- Docker, Linux
+- GitHub Actions
+- Cloud & self-hosted servers
 
-## Recent Activity
+---
 
-- Pushed to [stay-guide](https://github.com/engjellhas/stay-guide) on **January 13, 2026**.
-- Pushed to [stay-guide](https://github.com/engjellhas/stay-guide) on **January 9, 2026**.
-- Created a new branch in [stay-guide](https://github.com/engjellhas/stay-guide) on **January 9, 2026**.
+## 📊 GitHub Stats
 
-## Latest Blog Posts
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=engjellhas&show_icons=true&theme=transparent" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=engjellhas&layout=compact&theme=transparent" />
+</p>
 
-Check back soon for updates on my latest articles!
+---
 
-## Connect with Me
+## 🧩 Featured Projects
 
-{"linkedin":"https://www.linkedin.com/in/engjell-hasani-11b57619b"}
+> Public repos are just the **tip of the iceberg** 🧊  
+> Real systems, real users, real revenue → **private**
+
+- 🧠 AI-assisted medical imaging tools  
+- 🌾 AI crop monitoring & analytics  
+- 🛒 E-commerce & business platforms  
+- 🌐 Web apps for international clients  
+
+(Ask nicely and I might open-source something 👀)
+
+---
+
+## 🌐 Connect With Me
+
+- 🌍 Website: [aligator.xyz](https://www.aligator.xyz)
+- 🐙 GitHub: [@engjellhas](https://github.com/engjellhas)
+
+---
+
+⭐ If something here inspires you — drop a star  
+🤝 If you want to collaborate — reach out  
+🔐 If you’re looking for the *real* code — it’s probably private 😄
